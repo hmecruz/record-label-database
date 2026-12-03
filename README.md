@@ -78,9 +78,3 @@ docker-compose up --build     # app on http://localhost:5000
 ```
 
 Without Docker: `pip install -r requirements.txt`, then `python -m backend.main` from the repository root.
-
-## Known limitations
-
-- The Dockerfile is based on Debian 10, which is end of life, so the image may fail to build. The app runs on
-  Debian 12 with ODBC Driver 17 (`python:3.11-slim-bookworm` and Microsoft's `debian/12` package repository).
-- `reset_database.sh` always calls port 5000.
